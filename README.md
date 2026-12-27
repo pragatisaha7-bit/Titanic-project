@@ -21,3 +21,10 @@ This data was cleaned and a Logistic Regression model was trained on it.
 
 ## How To Run The Project
 1. First, install the libraries:
+2. Then run the app:
+   
+## Result
+The model takes passenger details and predicts the chances of survival.
+
+---
+Made by me while learning Machine Learning
