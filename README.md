@@ -20,8 +20,8 @@ This data was cleaned and a Logistic Regression model was trained on it.
 - `requirements.txt` - Libraries required to run the project
 
 ## How To Run The Project
-1. First, install the libraries:
-2. Then run the app:
+1. First, install the libraries: `pip install -r requirements.txt`
+2. Then run the app: `streamlit run app.py`
    
 ## Result
 The model takes passenger details and predicts the chances of survival.
